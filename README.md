@@ -77,6 +77,7 @@ https://github.com/ShadowOne333/Metroid-Zero-Mission-Redux
 5. **Original Gravity Suit** - Changes the Gravity Suit palette to that of the original vanilla Zero Mission (pink hue).
 6. **Original Room Transitions** - Restores the original timings for room transitions and doors.
 7. **Original Zero Suit Pistol Charge** - Changes back the behaviour of the Zero Suit Pistol so it auto-charges after a set amount of time, instead of having to press B to charge it as if it were a normal Charge Beam.
+8. **Sound Improvement** - Makes the music run at a higher frequency from 13kHz to 21Khz. **WARNING:** Using this patch causes slowdowns in game!!!
 
 -------------------
 
